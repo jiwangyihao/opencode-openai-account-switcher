@@ -1,5 +1,12 @@
 # opencode-openai-account-switcher
 
+[![npm version](https://img.shields.io/npm/v/opencode-openai-account-switcher.svg)](https://www.npmjs.com/package/opencode-openai-account-switcher)
+[![npm downloads](https://img.shields.io/npm/dw/opencode-openai-account-switcher.svg)](https://www.npmjs.com/package/opencode-openai-account-switcher)
+[![License: MPL-2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/jiwangyihao/opencode-openai-account-switcher?style=social)](https://github.com/jiwangyihao/opencode-openai-account-switcher/stargazers)
+
+套件导航 / Suite: [OpenCode J Super Suite](https://github.com/jiwangyihao/opencode-j-super-suite)
+
 `opencode-openai-account-switcher` 是 OpenCode 的 OpenAI / Codex 账号切换插件。它只管理 `openai` provider，并在多个 Codex 账号之间切换。
 
 ## 安装
